@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component with authentication state management, admin/parent view routing, profile setup modal, and Service Worker registration for PWA functionality.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profiles, classes, and messages with proper MessageType enum usage and type-safe state management.",
+  "frontend/src/pages/ParentView.tsx": "Parent-facing interface with Hindi text that displays class selector and message list without requiring authentication, includes a discreet teacher/admin login button at the bottom for authorized users.",
+  "frontend/src/pages/AdminView.tsx": "Admin dashboard with Hindi UI featuring tabbed interface for posting new messages and managing existing messages with full CRUD operations.",
+  "frontend/src/components/Header.tsx": "Application header displaying school name with conditional admin login button that only appears when showAdminLogin prop is true, supporting both authenticated and unauthenticated states.",
+  "frontend/src/components/Footer.tsx": "Simple footer component with Hindi copyright notice and caffeine.ai attribution link.",
+  "frontend/src/components/HeroSection.tsx": "Hero section featuring school imagery with \"दयानंद हाई स्कूल\" prominently displayed and welcome message in Hindi, highlighting key features with icons.",
+  "frontend/src/components/ClassSelector.tsx": "Grid of interactive class cards in Hindi that allow parents to select their child's class to view messages.",
+  "frontend/src/components/MessageList.tsx": "Displays chronological list of messages for selected class with Hindi UI text, MessageType enum for important message highlighting, and Hindi date formatting.",
+  "frontend/src/components/PostMessageForm.tsx": "Form component in Hindi for admins to create new messages with class selection, importance toggle using MessageType enum, and validation.",
+  "frontend/src/components/ManageMessages.tsx": "Admin interface in Hindi for viewing all messages with edit and delete actions, using MessageType enum and Hindi date formatting.",
+  "frontend/src/components/EditMessageDialog.tsx": "Modal dialog in Hindi for editing existing messages with pre-filled form fields using MessageType enum for message type handling.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal in Hindi that prompts authenticated users to set up their profile name on first login.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring school-themed blue, indigo, and purple palette for both light and dark modes.",
+  "frontend/public/manifest.json": "PWA manifest file with Hindi app name, theme colors, and icon configurations for various sizes supporting standalone display mode.",
+  "frontend/index.html": "Updated HTML entry point with Hindi lang attribute, PWA manifest link, theme-color meta tag, and Apple mobile web app meta tags for proper PWA support.",
+  "frontend/public/sw.js": "Service Worker implementation for PWA offline caching of assets, pages, and network-first strategy with cache fallback."
+}
